@@ -14,14 +14,14 @@ You can contribute by writing markdown files (like `git.md`, `vim.md`, `api-desi
 
 ## 💡 How to Contribute
 
+![Fork and Star](Assets/star_n_fork.png)
+
 1. **Star** this repository
 
 2. **Fork** this repo then **Clone** your fork  
    ```bash
    git clone https://github.com/<your-username>/hacktoberpedia.git
    ```
-![Fork and Star](Assets/star_n_fork.png)
-
 3. **Create a new branch**
 
    ```bash
