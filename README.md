@@ -13,6 +13,7 @@ You can contribute by writing markdown files (like `git.md`, `vim.md`, `api-desi
 ---
 
 ## 💡 How to Contribute
+![kid_thumbs_up_gif](Assets/thumbs-thumbs-up-kid.gif)
 
 ![Fork and Star](Assets/star_n_fork.png)
 
@@ -56,7 +57,7 @@ Once approved, your contribution will be marked **hacktoberfest-accepted**.
 
 ---
 
-## 🧭 Guidelines
+## Guidelines
 
 * Keep it **short and clear** — under 2–3 scrolls of content if possible
 * Use **markdown headings**, lists, and code blocks
@@ -66,7 +67,7 @@ Once approved, your contribution will be marked **hacktoberfest-accepted**.
 
 ---
 
-## 📂 Example Structure
+## Example Structure
 
 ```
 hacktoberpedia/
@@ -79,7 +80,7 @@ hacktoberpedia/
 
 ---
 
-## 🏆 Why Contribute?
+## Why Contribute?
 
 * Get your **Hacktoberfest PRs accepted**
 * Learn, write, and share knowledge
@@ -88,7 +89,7 @@ hacktoberpedia/
 
 ---
 
-## ⚖️ License
+## License
 
 This project is licensed under the **MIT License** — feel free to fork, learn, and share.
 
